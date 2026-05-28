@@ -1,0 +1,7 @@
+backup/
+originals/
+resources/js/
+*.bak
+*.tmp
+*.log
+
